@@ -40,3 +40,4 @@ pg_statio_sys_sequences | N | Y | N | N | N
 pg_statio_user_sequences | N | Y | N | N | N 
 pg_stat_user_functions | N | Y | N | N | N 
 pg_stat_xact_user_functions | N | U | N | N | N 
+pg_stat_statements | N | Y | N | N | N 
