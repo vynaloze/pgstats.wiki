@@ -4,16 +4,16 @@
 symbol | meaning
 --- | ---
 Y | implemented and covered with integration tests
-U | implemented and __not covered with integration tests__
+U | implemented and __not fully covered with integration tests__
 N | not implemented
 
 ## Overview
 view / version | 11 | 10 | 9.6 | 9.5 | 9.4
 --- |:---:|:---:|:---:|:---:|:---:
 pg_stat_activity | N | Y | N | N | N 
-pg_stat_replication | N | N | N | N | N 
-pg_stat_wal_receiver | N | N | N | N | N 
-pg_stat_subscription | N | N | N | N | N 
+pg_stat_replication | N | U | N | N | N 
+pg_stat_wal_receiver | N | U | N | N | N 
+pg_stat_subscription | N | U | N | N | N 
 pg_stat_ssl | N | Y | N | N | N 
 pg_stat_progress_vacuum | N | U | N | N | N 
 pg_stat_archiver | N | Y | N | N | N 
