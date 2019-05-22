@@ -1,1 +1,33 @@
-soon
+PostgreSQL view | pgstats equivalent | PG 11 | PG 10 | PG 9.6 | PG 9.5 | PG 9.4
+--- | --- |:---:|:---:|:---:|:---:|:---:
+pg_stat_activity | [PgStatActivity](https://godoc.org/github.com/vynaloze/pgstats#PgStatActivity) | Y | Y | Y | Y | Y 
+pg_stat_replication | [PgStatReplication](https://godoc.org/github.com/vynaloze/pgstats#PgStatReplication) | Y | Y | Y | Y | Y 
+pg_stat_wal_receiver | [PgStatWalReceiver](https://godoc.org/github.com/vynaloze/pgstats#PgStatWalReceiver) | Y | Y | Y | **N** | **N** 
+pg_stat_subscription | [PgStatSubscription](https://godoc.org/github.com/vynaloze/pgstats#PgStatSubscription) | Y | Y | **N** | **N** | **N** 
+pg_stat_ssl | [PgStatSsl](https://godoc.org/github.com/vynaloze/pgstats#PgStatSsl) | Y | Y | Y | Y | **N** 
+pg_stat_progress_vacuum | [PgStatProgressVacuum](https://godoc.org/github.com/vynaloze/pgstats#PgStatProgressVacuum) | Y | Y | Y | **N** | **N** 
+pg_stat_archiver | [PgStatArchiver](https://godoc.org/github.com/vynaloze/pgstats#PgStatArchiver) | Y | Y | Y | Y | Y 
+pg_stat_bgwriter | [PgStatBgWriter](https://godoc.org/github.com/vynaloze/pgstats#PgStatBgWriter) | Y | Y | Y | Y | Y 
+pg_stat_database | [PgStatDatabase](https://godoc.org/github.com/vynaloze/pgstats#PgStatDatabase) | Y | Y | Y | Y | Y 
+pg_stat_database_conflicts | [PgStatDatabaseConflicts](https://godoc.org/github.com/vynaloze/pgstats#PgStatDatabaseConflicts) | Y | Y | Y | Y | Y 
+pg_stat_all_tables | [PgStatAllTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatAllTables) | Y | Y | Y | Y | Y  
+pg_stat_sys_tables | [PgStatSystemTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatSystemTables) | Y | Y | Y | Y | Y  
+pg_stat_user_tables | [PgStatUserTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatUserTables) | Y | Y | Y | Y | Y  
+pg_stat_xact_all_tables | [PgStatXactAllTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatXactAllTables) | Y | Y | Y | Y | Y  
+pg_stat_xact_sys_tables | [PgStatXactSystemTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatXactSystemTables) | Y | Y | Y | Y | Y 
+pg_stat_xact_user_tables  | [PgStatXactUserTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatXactUserTables) | Y | Y | Y | Y | Y  
+pg_stat_all_indexes | [PgStatAllIndexes](https://godoc.org/github.com/vynaloze/pgstats#PgStatAllIndexes) | Y | Y | Y | Y | Y 
+pg_stat_sys_indexes | [PgStatSystemIndexes](https://godoc.org/github.com/vynaloze/pgstats#PgStatSystemIndexes) | Y | Y | Y | Y | Y 
+pg_stat_user_indexes | [PgStatUserIndexes](https://godoc.org/github.com/vynaloze/pgstats#PgStatUserIndexes) | Y | Y | Y | Y | Y  
+pg_statio_all_tables | [PgStatIoAllTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoAllTables) | Y | Y | Y | Y | Y  
+pg_statio_sys_tables | [PgStatIoSystemTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoSystemTables) | Y | Y | Y | Y | Y 
+pg_statio_user_tables | [PgStatIoUserTables](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoUserTables) | Y | Y | Y | Y | Y  
+pg_statio_all_indexes | [PgStatIoAllIndexes](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoAllIndexes) | Y | Y | Y | Y | Y 
+pg_statio_sys_indexes | [PgStatIoSystemIndexes](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoSystemIndexes) | Y | Y | Y | Y | Y  
+pg_statio_user_indexes | [PgStatIoUserIndexes](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoUserIndexes) | Y | Y | Y | Y | Y 
+pg_statio_all_sequences | [PgStatIoAllSequences](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoAllSequences) | Y | Y | Y | Y | Y  
+pg_statio_sys_sequences | [PgStatIoSystemSequences](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoSystemSequences) | Y | Y | Y | Y | Y  
+pg_statio_user_sequences | [PgStatIoUserSequences](https://godoc.org/github.com/vynaloze/pgstats#PgStatIoUserSequences) | Y | Y | Y | Y | Y  
+pg_stat_user_functions | [PgStatUserFunctions](https://godoc.org/github.com/vynaloze/pgstats#PgStatUserFunctions) | Y | Y | Y | Y | Y  
+pg_stat_xact_user_functions | [PgStatXactUserFunctions](https://godoc.org/github.com/vynaloze/pgstats#PgStatXactUserFunctions) | Y | Y | Y | Y | Y
+pg_stat_statements | [PgStatStatements](https://godoc.org/github.com/vynaloze/pgstats#PgStatStatements) | Y | Y | Y | Y | Y  
